@@ -374,3 +374,7 @@
 {"ts":"2026-12-31T08:36:56.432Z","endpoint":"verdict","url":"https://api.lumitrades.io/v1/verdict?url=https://api.example.com/v1/data","status":402,"ms":825.0,"up":true,"run":"52932607727"}
 {"ts":"2026-12-31T08:36:57.257Z","endpoint":"trust_check","url":"https://api.lumitrades.io/v1/trust/check?url=https://api.example.com/v1/data","status":200,"ms":1315.8,"up":false,"run":"52932607727"}
 {"ts":"2026-12-31T08:36:58.573Z","endpoint":"well_known_x402","url":"https://lumitrades.io/.well-known/x402","status":200,"ms":253.7,"up":true,"run":"52932607727"}
+{"ts":"2026-12-31T16:44:07.106Z","endpoint":"health","url":"https://api.lumitrades.io/health","status":200,"ms":495.0,"up":true,"run":"53001982529"}
+{"ts":"2026-12-31T16:44:07.602Z","endpoint":"verdict","url":"https://api.lumitrades.io/v1/verdict?url=https://api.example.com/v1/data","status":402,"ms":657.2,"up":true,"run":"53001982529"}
+{"ts":"2026-12-31T16:44:08.259Z","endpoint":"trust_check","url":"https://api.lumitrades.io/v1/trust/check?url=https://api.example.com/v1/data","status":200,"ms":1538.6,"up":false,"run":"53001982529"}
+{"ts":"2026-12-31T16:44:09.798Z","endpoint":"well_known_x402","url":"https://lumitrades.io/.well-known/x402","status":200,"ms":205.2,"up":true,"run":"53001982529"}
